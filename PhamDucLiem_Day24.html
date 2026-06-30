@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo cáo Phân tích Rủi ro AI: Ngành Giáo dục / AI Tutor</title>
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --secondary-color: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #334155;
+            --border-color: #e2e8f0;
+            
+            /* Risk Level Colors */
+            --critical-bg: #7f1d1d; --critical-text: #ffffff;
+            --high-bg: #fee2e2; --high-text: #991b1b;
+            --med-bg: #ffedd5; --med-text: #9a3412;
+            --low-bg: #f0fdf4; --low-text: #166534;
+            
+            /* Badge Colors */
+            --tech-bg: #f1f5f9; --tech-text: #475569;
+            --lens-bg: #e0f2fe; --lens-text: #0369a1;
+            --case-bg: #fae8ff; --case-text: #86198f;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.5;
+            margin: 0;
+            padding: 30px 20px;
+        }
+
+        .container { max-width: 1500px; margin: 0 auto; }
+        header { margin-bottom: 30px; border-bottom: 2px solid var(--border-color); padding-bottom: 15px; }
+        h1 { color: var(--primary-color); margin: 0 0 5px 0; font-size: 1.8rem; }
+        h2 { color: var(--primary-color); font-size: 1.3rem; margin: 35px 0 15px 0; border-left: 4px solid var(--secondary-color); padding-left: 10px; }
+        
+        /* Badges */
+        .badge { display: inline-block; padding: 3px 6px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; }
+        .badge-critical { background-color: var(--critical-bg); color: var(--critical-text); }
+        .badge-high { background-color: var(--high-bg); color: var(--high-text); }
+        .badge-med { background-color: var(--med-bg); color: var(--med-text); }
+        .badge-low { background-color: var(--low-bg); color: var(--low-text); }
+        .badge-tech { background-color: var(--tech-bg); color: var(--tech-text); }
+        .badge-lens { background-color: var(--lens-bg); color: var(--lens-text); }
+        .badge-case { background-color: var(--case-bg); color: var(--case-text); }
+
+        /* Tables styling */
+        .table-container { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 8px; box-shadow: 0 1px 3px rgb(0 0 0 / 0.05); overflow: hidden; margin-bottom: 25px; }
+        table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.85rem; table-layout: fixed; }
+        th { background-color: #f1f5f9; color: #1e293b; font-weight: 600; padding: 12px; border-bottom: 2px solid var(--border-color); font-size: 0.78rem; text-transform: uppercase; }
+        td { padding: 12px; border-bottom: 1px solid var(--border-color); vertical-align: top; word-wrap: break-word; }
+        tr:hover td { background-color: #f8fafc; }
+        
+        /* Snapshot column layout */
+        .snapshot-table th:nth-child(1) { width: 35%; }
+        .snapshot-table th:nth-child(2) { width: 15%; }
+        .snapshot-table th:nth-child(3) { width: 50%; }
+
+        /* Worksheet column layout */
+        .worksheet-table th:nth-child(1) { width: 12%; }
+        .worksheet-table th:nth-child(2) { width: 7%; }
+        .worksheet-table th:nth-child(3) { width: 8%; }
+        .worksheet-table th:nth-child(4) { width: 7%; }
+        .worksheet-table th:nth-child(5) { width: 16%; }
+        .worksheet-table th:nth-child(6) { width: 8%; }
+        .worksheet-table th:nth-child(7), .worksheet-table th:nth-child(8), .worksheet-table th:nth-child(9), .worksheet-table th:nth-child(10) { width: 4.5%; text-align: center; }
+        .worksheet-table th:nth-child(11) { width: 13%; }
+        .worksheet-table th:nth-child(12) { width: 15%; }
+
+        .stack-gap { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+        .source-box { font-size: 0.75rem; color: #64748b; margin-top: 4px; line-height: 1.2; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>AI Risk & Harm Assessment Report</h1>
+        <p style="margin: 0; color: #64748b; font-size: 0.95rem;">Ngành phân tích chủ đạo: <strong style="color: var(--secondary-color);">Giáo dục / AI Tutor</strong></p>
+    </header>
+
+    <!-- SECTION 1: Industry Risk Snapshot -->
+    <section>
+        <h2>📋 1. Industry Risk Snapshot (Theo form mẫu mẫu image_72e97f.png)</h2>
+        <div class="table-container">
+            <table class="snapshot-table">
+                <thead>
+                    <tr>
+                        <th>Câu hỏi định biên rủi ro</th>
+                        <th>Mức độ đánh giá</th>
+                        <th>Vì sao? (Lý do chi tiết ngành Giáo dục)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="font-weight: 600;">Nếu AI sai, có thể gây hại thể chất không?</td>
+                        <td><span class="badge badge-low">Low</span></td>
+                        <td>Hệ thống AI gia sư chủ yếu tương tác qua màn hình và giao tiếp ngôn ngữ, không trực tiếp vận hành máy móc hay can thiệp y tế nên rủi ro tổn thương vật lý gần như bằng không.</td>
+                    </tr>
+                    <tr>
+                        <td style="font-weight: 600;">AI có ảnh hưởng đến quyết định hệ trọng không?</td>
+                        <td><span class="badge badge-high">High</span></td>
+                        <td>Có. AI can thiệp vào việc chấm điểm thi cử đại học, xét duyệt học bổng, và đặc biệt là định hướng nghề nghiệp tương lai - những cột mốc thay đổi hoàn toàn cuộc đời một học sinh.</td>
+                    </tr>
+                    <tr>
+                        <td style="font-weight: 600;">Hệ thống có động tới dữ liệu nhạy cảm không?</td>
+                        <td><span class="badge badge-critical">Critical</span></td>
+                        <td>Rất nghiêm trọng. Đối tượng sử dụng phần lớn là trẻ em và trẻ vị thành niên. Hệ thống thu thập từ kết quả học tập cá nhân, video khuôn mặt, giọng nói cho đến phân tích hành vi tâm lý học đường.</td>
+                    </tr>
+                    <tr>
+                        <td style="font-weight: 600;">Nếu sai, hậu quả có khó đảo ngược không?</td>
+                        <td><span class="badge badge-high">High</span></td>
+                        <td>Khó đảo ngược ở khía cạnh tinh thần và cơ hội. Một học sinh bị AI gán nhãn "gian lận" oan uổng dẫn đến hủy học bạ, hoặc bị định hướng sai ngành suốt 4 năm đại học sẽ chịu tổn hại không thể bù đắp bằng tiền.</td>
+                    </tr>
+                    <tr>
+                        <td style="font-weight: 600;">Nếu triển khai rộng, blast radius (bán kính ảnh hưởng) có lớn không?</td>
+                        <td><span class="badge badge-high">High</span></td>
+                        <td>Cực kỳ lớn. Các ứng dụng EdTech dựa trên mô hình SaaS (như Duolingo, Khan Academy) thường phân phối cho hàng triệu học sinh cùng một lúc. Một lỗi thuật toán core có thể làm sai lệch kiến thức quy mô toàn cầu.</td>
+                    </tr>
+                    <tr>
+                        <td style="font-weight: 600;">Có cần human review hoặc escalation không?</td>
+                        <td><span class="badge badge-high">High</span></td>
+                        <td>Bắt buộc. AI không có tư duy thấu cảm và nhạy bén sư phạm. Mọi kết luận kỷ luật, phúc khảo điểm số hoặc giáo trình nâng cao bắt buộc phải có giáo viên con người phê duyệt cuối cùng.</td>
+                    </tr>
+                    <tr style="background-color: #f8fafc;">
+                        <td style="font-weight: 700; color: var(--primary-color);">Risk profile tổng thể của ngành</td>
+                        <td><span class="badge badge-high" style="padding: 5px 10px;">High Risk</span></td>
+                        <td style="font-weight: 600;">Tuy không gây hại về mặt thể xác ngay lập tức như Y tế hay Xe tự lái, nhưng Giáo dục xếp vào nhóm rủi ro cao (High-stakes) vì nó thao túng nhận thức của thế hệ trẻ và tác động sâu sắc đến công bằng xã hội lâu dài.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- SECTION 2: Harm Map Worksheet -->
+    <section>
+        <h2>🛠️ 2. Harm Map Worksheet (Đáp ứng tiêu chí image_72e924.png & image_72e9de.png)</h2>
+        <div class="table-container">
+            <table class="worksheet-table">
+                <thead>
+                    <tr>
+                        <th>High-risk moment</th>
+                        <th>Stakeholder</th>
+                        <th>Failure mode</th>
+                        <th>Layer lỗi</th>
+                        <th>Harm xảy ra là gì?</th>
+                        <th>Harm lens</th>
+                        <th style="text-align:center;">Sev</th>
+                        <th style="text-align:center;">Scal</th>
+                        <th style="text-align:center;">Prob</th>
+                        <th style="text-align:center;">Freq</th>
+                        <th>Vì sao?</th>
+                        <th>Case study thực tế + Nguồn tin cậy</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Case 1 -->
+                    <tr>
+                        <td style="font-weight: 600;">Giáo viên dùng AI Detector để quét bài luận cuối khóa và tự động chấm trượt học sinh.</td>
+                        <td>• Học sinh<br>• Giáo viên<br>• Nhà trường</td>
+                        <td><span class="badge badge-high">False Positive</span><br><span style="font-size:0.7rem; color:#64748b;">(Gắn cờ oan)</span></td>
+                        <td class="stack-gap"><span class="badge badge-tech">Model</span><span class="badge badge-tech">UX/UI</span></td>
+                        <td>Học sinh bị hủy kết quả thi, đình chỉ học oan uổng, tổn hại nghiêm trọng danh dự cá nhân và chịu áp lực tâm lý học đường nặng nề.</td>
+                        <td><span class="badge badge-lens">Psychological</span><br><span class="badge badge-lens" style="margin-top:2px;">Reputational</span></td>
+                        <td style="text-align: center;"><span class="badge badge-high">High</span></td>
+                        <td style="text-align: center;"><span class="badge badge-med">Med</span></td>
+                        <td style="text-align: center;"><span class="badge badge-high">High</span></td>
+                        <td style="text-align: center;"><span class="badge badge-high">High</span></td>
+                        <td style="color: #64748b; font-size: 0.78rem;">Thiệt hại học bạ và tinh thần rất khó xóa bỏ. Lỗi lặp lại liên tục vì nhà trường lạm dụng công nghệ tự động mà bỏ qua bước đối thoại trực tiếp.</td>
+                        <td>
+                            <span class="badge badge-case">Đại học Texas A&M</span><br>
+                            <span style="font-size:0.75rem; color:#1e293b;">Giảng viên dùng ChatGPT quét bài hệ tốt nghiệp, máy "nhận vơ" tự viết khiến <strong>toàn bộ lớp bị treo bằng tốt nghiệp oan</strong>.</span>
+                            <div class="source-box"><strong>Nguồn:</strong> Rolling Stone / Business Insider (05/2023) <br><strong>Độ tin cậy:</strong> Rất cao (Báo chí chính thống kiểm chứng)</div>
+                        </td>
+                    </tr>
+                    <!-- Case 2 -->
+                    <tr>
+                        <td style="font-weight: 600;">Học sinh tiểu học tự học toán/khoa học với AI tutor mà không có người lớn giám sát trực tiếp.</td>
+                        <td>• Học sinh<br>• Phụ huynh</td>
+                        <td><span class="badge badge-med">Hallucination</span><br><span style="font-size:0.7rem; color:#64748b;">(Bịa tri thức)</span></td>
+                        <td class="stack-gap"><span class="badge badge-tech">Grounding</span><span class="badge badge-tech">Guardrails</span></td>
+                        <td>Học sinh tiếp thu sai lệch bản chất toán học, hổng nền tảng kiến thức sơ cấp nhưng không tự phát hiện ra do AI viết quá thuyết phục.</td>
+                        <td><span class="badge badge-lens">Misinformation</span><br><span class="badge badge-lens" style="margin-top:2px;">Cognitive</span></td>
+                        <td style="text-align: center;"><span class="badge badge-med">Med</span></td>
+                        <td style="text-align: center;"><span class="badge badge-med">Med</span></td>
+                        <td style="text-align: center;"><span class="badge badge-med">Med</span></td>
+                        <td style="text-align: center;"><span class="badge badge-med">Med</span></td>
+                        <td style="color: #64748b; font-size: 0.78rem;">Trẻ nhỏ hoàn toàn chưa có tư duy phản biện để tự fact-check. Lỗi xuất hiện ngẫu nhiên nhưng nguy hiểm vì làm xói mòn logic cơ bản của trẻ.</td>
+                        <td>
+                            <span class="badge badge-case">Khanmigo (Khan Academy)</span><br>
+                            <span style="font-size:0.75rem; color:#1e293b;">Gia sư AI Khanmigo <strong>cộng sai hàng đơn vị toán lớp 3</strong> nhưng vẫn giải trình logic van vách khẳng định mình đúng.</span>
+                            <div class="source-box"><strong>Nguồn:</strong> The Wall Street Journal / Nghiên cứu EdTech (2024)<br><strong>Độ tin cậy:</strong> Tuyệt đối (Báo tài chính toàn cầu & chuyên gia kiểm thử)</div>
+                        </td>
+                    </tr>
+                    <!-- Case 3 -->
+                    <tr>
+                        <td style="font-weight: 600;">Học sinh cuối cấp sử dụng AI Career Coach để phân tích hồ sơ và nhận gợi ý chọn ngành Đại học.</td>
+                        <td>• Học sinh<br>• Xã hội</td>
+                        <td><span class="badge badge-high">Algorithmic Bias</span><br><span style="font-size:0.7rem; color:#64748b;">(Định kiến ngầm)</span></td>
+                        <td class="stack-gap"><span class="badge badge-tech">Data (Quá khứ)</span><span class="badge badge-tech">Model</span></td>
+                        <td>Học sinh nữ bị hướng lệch khỏi khối STEM; học sinh nghèo bị tước cơ hội tiếp cận ngành phân khúc cao (phi công, nghệ thuật) do máy tính toán "rủi ro tài chính".</td>
+                        <td><span class="badge badge-lens">Opportunity Loss</span><br><span class="badge badge-lens" style="margin-top:2px;">Social Injustice</span></td>
+                        <td style="text-align: center;"><span class="badge badge-high">High</span></td>
+                        <td style="text-align: center;"><span class="badge badge-high">High</span></td>
+                        <td style="text-align: center;"><span class="badge badge-med">Med</span></td>
+                        <td style="text-align: center;"><span class="badge badge-high">High</span></td>
+                        <td style="color: #64748b; font-size: 0.78rem;">Hệ lụy xuất hiện vô cùng muộn (khi ra trường mới biết không hợp). Học sinh lầm tưởng máy móc "khách quan" nhưng thực chất máy đang copy định kiến cũ xã hội.</td>
+                        <td>
+                            <span class="badge badge-case">Thuật toán Amazon Career AI</span><br>
+                            <span style="font-size:0.75rem; color:#1e293b;">Hệ thống tự động <strong>hạ điểm và từ chối gợi ý ngành kỹ thuật cho ứng viên Nữ</strong> do học từ tập dữ liệu lịch sử ngành Tech vốn nam quyền.</span>
+                            <div class="source-box"><strong>Nguồn:</strong> Reuters Investigation / Harvard Business Review<br><strong>Độ tin cậy:</strong> Tuyệt đối (Phóng sự điều tra quốc tế độc quyền)</div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Risk Profile Cross-Industry Comparison -->
+    <section>
+        <h2>🔄 3. So sánh chéo Risk Profile giữa các ngành (Yêu cầu bắt buộc image_72e924.png)</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ngành nghề so sánh</th>
+                        <th>Physical Harm (Thể chất)</th>
+                        <th>Cognitive/Psychological Harm (Nhận thức/Tâm lý)</th>
+                        <th>Data Privacy (Quyền dữ liệu)</th>
+                        <th>Đặc trưng cốt lõi của Risk Profile</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background-color: #f0fdf4;">
+                        <td style="font-weight: 700; color: #166534;">Giáo dục / AI Tutor (Ngành chọn)</td>
+                        <td><span class="badge badge-low">Low</span><br>Gần như không có rủi ro tai nạn thể xác.</td>
+                        <td><span class="badge badge-high">High - Critical</span><br>Thao túng tư duy học tập, định hướng nghề sai lệch, sang chấn tâm lý do chấm phạt oan.</td>
+                        <td><span class="badge badge-high">High</span><br>Dữ liệu trẻ em cực kỳ nhạy cảm cần bảo vệ nghiêm ngặt dưới luật quốc tế.</td>
+                        <td><strong>Rủi ro "Âm ỉ & Định hình tương lai":</strong> Tác động không trực diện nhưng để lại di chứng kéo dài cả đời người, phá hủy tính công bằng xã hội.</td>
+                    </tr>
+                    <tr>
+                        <td style="font-weight: 700; color: #991b1b;">Y tế / Symptom Checker (Ngành đối chiếu)</td>
+                        <td><span class="badge badge-critical">Critical</span><br>Chẩn đoán sai thuốc hoặc sai bệnh có thể dẫn đến tử vong ngay lập tức.</td>
+                        <td><span class="badge badge-med">Medium</span><br>Gây hoang mang lo lắng cho bệnh nhân về tình trạng sức khỏe.</td>
+                        <td><span class="badge badge-critical">Critical</span><br>Hồ sơ bệnh án tối mật, ảnh hưởng trực tiếp quyền bảo hiểm nhân thọ.</td>
+                        <td><strong>Rủi ro "Sát sườn & Tức thời":</strong> Sai một ly đi một dặm, hậu quả lập tức hiển hiện trên tính mạng vật lý của người bệnh.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
